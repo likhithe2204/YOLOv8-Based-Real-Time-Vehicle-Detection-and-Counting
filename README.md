@@ -4,7 +4,7 @@
 
 A **high-performance traffic surveillance system** that detects, tracks, and counts vehicles in real-time using YOLOv8 and SORT. Designed for smart city projects, traffic monitoring, and research in autonomous vehicles.
 
----
+--- 
 
 ## 🔥 Features
 
